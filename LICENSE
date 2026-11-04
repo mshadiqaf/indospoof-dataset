@@ -1,0 +1,70 @@
+INDO-SPOOF Research License, Version 1.0
+Lisensi Riset INDO-SPOOF, Versi 1.0
+
+Copyright (c) 2026 Tim Pencipta INDO-SPOOF, Institut Teknologi Kalimantan.
+Hak cipta (c) 2026 Tim Pencipta INDO-SPOOF, Institut Teknologi Kalimantan.
+
+------------------------------------------------------------------------
+BAHASA INDONESIA
+------------------------------------------------------------------------
+
+Lisensi ini mengatur penggunaan basis data INDO-SPOOF, yang terdiri atas
+(a) berkas audio, yaitu rekaman bona fide dan audio spoof hasil sintesis,
+dan (b) metadata, yaitu transkrip, log pembuatan, konfigurasi, dan
+dokumentasi.
+
+1. Metadata. Metadata boleh digunakan, disalin, dan diadaptasi untuk
+   tujuan apa pun dengan mencantumkan sitasi INDO-SPOOF (Creative Commons
+   Attribution 4.0 International, CC BY 4.0).
+
+2. Berkas audio. Berkas audio diberikan atas permintaan kepada Tim
+   Pencipta dan hanya boleh digunakan sesuai ketentuan berikut:
+   a. Penggunaan terbatas untuk penelitian dan pendidikan, tidak untuk
+      tujuan komersial.
+   b. Dilarang menggunakan audio untuk mengkloning, meniru, atau membuat
+      ulang suara penutur, kecuali untuk eksperimen deteksi pemalsuan
+      suara yang hasilnya tidak disebarluaskan.
+   c. Dilarang mencoba mengidentifikasi atau menghubungi penutur.
+   d. Dilarang menyebarkan ulang berkas audio, utuh maupun sebagian,
+      tanpa izin tertulis dari Tim Pencipta. Hasil olahan berupa fitur,
+      skor, dan model boleh dipublikasikan.
+   e. Publikasi yang menggunakan INDO-SPOOF wajib mencantumkan sitasi
+      INDO-SPOOF.
+
+3. Pelanggaran atas ketentuan di atas mengakhiri hak penggunaan secara
+   otomatis. Seluruh salinan berkas audio wajib dihapus.
+
+4. Basis data diberikan apa adanya, tanpa jaminan apa pun. Tim Pencipta
+   tidak bertanggung jawab atas kerugian yang timbul dari penggunaannya.
+
+------------------------------------------------------------------------
+ENGLISH
+------------------------------------------------------------------------
+
+This license governs the use of the INDO-SPOOF database, consisting of
+(a) audio files, namely bona fide recordings and synthesized spoof audio,
+and (b) metadata, namely transcripts, generation logs, configurations, and
+documentation.
+
+1. Metadata. The metadata may be used, copied, and adapted for any purpose
+   provided that INDO-SPOOF is cited (Creative Commons Attribution 4.0
+   International, CC BY 4.0).
+
+2. Audio files. Audio files are provided upon request to the Creator Team
+   and may only be used under the following terms:
+   a. Use is limited to research and education, not for commercial
+      purposes.
+   b. The audio must not be used to clone, imitate, or recreate the
+      speakers' voices, except for spoofing-detection experiments whose
+      outputs are not distributed.
+   c. No attempt may be made to identify or contact the speakers.
+   d. The audio files, in whole or in part, must not be redistributed
+      without written permission from the Creator Team. Derived results
+      such as features, scores, and models may be published.
+   e. Publications using INDO-SPOOF must cite INDO-SPOOF.
+
+3. Any breach of the terms above automatically terminates the right of
+   use. All copies of the audio files must be deleted.
+
+4. The database is provided "as is", without warranty of any kind. The
+   Creator Team is not liable for any damages arising from its use.

@@ -1,0 +1,21 @@
+# Binary Audio Assets (Kept locally, excluded from git repo)
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.zip
+*.tar.gz
+*.tar
+
+# Temp & Cache
+.DS_Store
+*.bak
+*.tmp
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+
+.git.bak
